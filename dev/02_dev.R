@@ -9,7 +9,7 @@
 # 2. All along your project
 
 golem::add_fct("nav")
-golem::add_fct("row")
+# golem::add_fct("row")
 
 ## 2.1 Add modules
 
@@ -18,6 +18,7 @@ golem::add_module(name = "dataviz")
 golem::add_module(name = "raw")
 
 golem::add_utils("ui", "dataviz")
+
 
 ## 2.2 Add dependencies
 
